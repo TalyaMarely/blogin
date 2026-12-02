@@ -1,0 +1,24 @@
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pagination a {
+    font-family: "Lato", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 21.6px;
+    font-style: normal;
+    text-align: center;
+    letter-spacing: 0.9px;
+    color: var(--clr-pagination);
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.pagination a:hover,
+.pagination a:active {
+    color: var(--clr-green);
+}
