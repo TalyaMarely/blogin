@@ -1,0 +1,17 @@
+@font-face {
+    font-family: Eurofurence;
+    src: url('../../fonts/eurofurence/eurof55.ttf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: Lato;
+    src: url('../../fonts/Lato/Lato-Regular.ttf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: Lato;
+    src: url('../../fonts/Lato/Lato-Bold.ttf');
+    font-weight: 700;
+}
