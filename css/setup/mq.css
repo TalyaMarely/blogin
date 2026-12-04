@@ -35,6 +35,10 @@
         font-size: 0.875rem;
         margin-top: 1.071em;
     }
+
+    .main-nav li {
+        width: clamp(90px, 12vw, 133px);
+    }
 }
 
 @media (max-width: 600px) {
@@ -93,5 +97,9 @@
 
     .copyright {
         font-size: 0.75rem;
+    }
+
+    .card:last-of-type {
+        margin-bottom: 40px;
     }
 }
