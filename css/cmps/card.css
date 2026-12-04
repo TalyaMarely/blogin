@@ -11,6 +11,7 @@
     object-fit: cover;
     flex-shrink: 0;
 }
+
 .card:last-of-type {
     margin-bottom: 78px;
 }
@@ -47,6 +48,9 @@
     text-decoration: none;
     display: inline-block;
     margin-top: 3.25em;
+    border: 2px solid var(--clr-continue-reading);
+    border-radius: 2em;
+    padding: 0.5em 1.5em;
 }
 
 .continue-reading .arrow {
@@ -55,6 +59,7 @@
 
 .continue-reading:hover {
     color: var(--clr-green);
+    border-color: var(--clr-green);
 }
 
 .continue-reading:hover .arrow {
