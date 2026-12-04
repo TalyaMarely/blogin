@@ -43,11 +43,24 @@
     align-items: center;
     width: 2.6875rem;
     height: 2.6875rem;
-    font-size: 43px;
+    font-size: 1.125rem;
     text-decoration: none;
-    color: #e5e5e5;
+    background-color: var(--clr-social-bg);
+    color: white;
 }
 
-.social-links a:hover {
-    color: #516fad;
+.social-links .facebook:hover {
+    background-color: var(--clr-facebook);
+}
+
+.social-links .twitter:hover {
+    background-color: var(--clr-twitter);
+}
+
+.social-links .instagram:hover {
+    background-color: var(--clr-instagram);
+}
+
+.social-links .youtube:hover {
+    background-color: var(--clr-youtube);
 }
