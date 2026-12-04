@@ -65,3 +65,8 @@
 .continue-reading:hover .arrow {
     display: inline;
 }
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+}
