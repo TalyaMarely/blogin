@@ -11,5 +11,6 @@
 @import 'cmps/card.css';
 @import 'cmps/pagination.css';
 @import 'cmps/footer.css';
+@import url('cmps/modal.css');
 
 @import 'setup/mq.css';

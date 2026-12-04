@@ -1,0 +1,78 @@
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s;
+}
+
+.modal:target {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    position: relative;
+    background-color: white;
+    padding: 2.5rem;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    border-radius: 12px;
+    transform: translateY(-30px);
+    transition: transform 0.3s ease;
+}
+
+.modal:target .modal-content {
+    transform: translateY(0);
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 2rem;
+    text-decoration: none;
+    color: var(--clr-title);
+}
+
+.modal-close:hover {
+    color: var(--clr-green);
+}
+
+.modal h2 {
+    font-size: 1.5rem;
+    color: var(--clr-title);
+    margin-bottom: 1em;
+}
+
+.modal input {
+    width: 100%;
+    padding: 0.75em;
+    font-family: inherit;
+    font-size: 1rem;
+    border: 1px solid var(--clr-continue-reading);
+    border-radius: 6px;
+}
+
+.modal button {
+    margin-top: 1em;
+    padding: 0.75em 2em;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: var(--clr-green);
+    color: white;
+    border: none;
+    border-radius: 2em;
+    cursor: pointer;
+}
+
+.modal button:hover {
+    background-color: var(--clr-header-bg);
+}
