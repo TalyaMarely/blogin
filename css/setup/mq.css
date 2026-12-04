@@ -71,24 +71,34 @@
     }
 
     .header-content {
-        flex-direction: row;
-        flex-wrap: wrap;
-        padding-block: 25px;
-        gap: 20px;
-    }
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-block: 25px;
+    gap: 0;
+}
 
     .hamburger {
         display: flex;
     }
 
     .main-nav {
-        display: none;
-        width: 100%;
-    }
+    width: 100%;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    visibility: hidden;
+    transition: max-height 0.4s ease,
+            opacity 0.3s ease,
+            visibility 0.4s,
+            margin-top 0.4s ease;
+}
 
-    .menu-toggle:checked ~ .main-nav {
-        display: block;
-    }
+.menu-toggle:checked ~ .main-nav {
+    max-height: 300px;
+    opacity: 1;
+    visibility: visible;
+    margin-top: 20px;
+}
 
     .main-nav ul {
         flex-direction: column;
