@@ -4,24 +4,21 @@
     height: 133px;
     width: 100%;
     color: white;
-    
 }
 
-.header-content{
+.header-content {
     display: flex;
     justify-content: space-between;
     align-items: center;
     height: 100%;
 }
 
-
-
 .main-logo {
-    font-family: Eurofurence, sans-serif;
-    font-size: 40px;
+    font-family: "Eurofurence", sans-serif;
+    font-size: 2.5rem;
     font-weight: normal;
-    line-height: 20px;
-    letter-spacing: -0.8px;
+    line-height: 0.5;
+    letter-spacing: -0.02em;
     margin: 0;
 }
 
@@ -34,7 +31,6 @@
     list-style: none;
     padding: 0;
     margin: 0;
-
 }
 
 .main-nav li {
@@ -42,22 +38,20 @@
     text-align: center;
 }
 
-
 .main-nav a {
-    font-family: "Lato";
+    font-family: "Lato", sans-serif;
     color: white;
     text-decoration: none;
-    font-size: 16px;
+    font-size: 1rem;
     font-weight: bold;
     font-style: normal;
-    line-height: 48px;
-    letter-spacing: 0.8px;
+    line-height: 3;
+    letter-spacing: 0.05em;
     display: flex;
     justify-content: center;
     align-items: center;
     height: 133px;
     border-inline-end: 1px solid var(--clr-header-shadow);
-    
 }
 
 .main-nav a:hover,

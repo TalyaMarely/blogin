@@ -2,7 +2,11 @@
     box-sizing: border-box;
 }
 
+html {
+    font-size: 100%;
+}
+
 body {
-    font-family: Lato, sans-serif;
+    font-family: "Lato", sans-serif;
     margin: 0;
 }
