@@ -12,5 +12,7 @@
 @import 'cmps/pagination.css';
 @import 'cmps/footer.css';
 @import url('cmps/modal.css');
+@import url('cmps/dropdown.css');
+
 
 @import 'setup/mq.css';
